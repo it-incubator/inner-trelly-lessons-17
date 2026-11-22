@@ -1,6 +1,7 @@
 import "./App.css"
 import { selectThemeMode } from "@/app/app-slice"
-import { ErrorSnackbar, Header } from "@/common/components"
+import { ErrorSnackbar } from "@/common/components"
+import { Header } from "@/common/components/Header/Header"
 import { useAppSelector } from "@/common/hooks"
 import { Routing } from "@/common/routing"
 import { getTheme } from "@/common/theme"
